@@ -25,10 +25,10 @@ public class cricketer_application {
             System.out.print("Enter the number runs scored by " + batsmen[0] + " at " + stadiums[i] + ": ");
             runs[i][0] = input.nextInt();
             
-            System.out.println("Enter the number runs scored by " + batsmen[1] + " at " + stadiums[i] + ": ");
+            System.out.print("Enter the number runs scored by " + batsmen[1] + " at " + stadiums[i] + ": ");
             runs[i][1] = input.nextInt();
             
-            System.out.println("Enter the number runs scored by " + batsmen[2] + " at " + stadiums[i] + ": ");
+            System.out.print("Enter the number runs scored by " + batsmen[2] + " at " + stadiums[i] + ": ");
             runs[i][2] = input.nextInt();
         }
         
